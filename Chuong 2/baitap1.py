@@ -1,0 +1,1 @@
+print("Bai tap 1 chuong 2")
